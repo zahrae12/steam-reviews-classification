@@ -1,0 +1,43 @@
+
+# Original dataset
+archive.zip
+steam_reviews.csv
+
+# Generated datasets and model outputs
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.keras
+
+# Large extracted datasets
+week4_out/
+week5_out/
+data/
+datasets/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+week2_out/
+week3_out/
+
+# Extracted dataset
+witcher3_english.csv.gz
