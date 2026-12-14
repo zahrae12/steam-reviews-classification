@@ -60,3 +60,6 @@ __pycache__/
 # Environment variables and secrets
 .env
 .env.*
+
+!models/svm_model.pkl
+!models/tfidf_vectorizer.pkl

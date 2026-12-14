@@ -1,0 +1,10 @@
+{
+    "threshold": 0.18820729503107264,
+    "labels": {
+        "0": "Recommended",
+        "1": "Not Recommended"
+    },
+    "model": "LinearSVC",
+    "best_C": 0.1,
+    "class_weight": "balanced"
+}
