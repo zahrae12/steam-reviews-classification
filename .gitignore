@@ -41,3 +41,22 @@ week3_out/
 
 # Extracted dataset
 witcher3_english.csv.gz
+
+# Datasets
+data/raw/
+data/processed/
+*.csv
+*.csv.gz
+*.zip
+
+# Saved models and vectorizers
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
